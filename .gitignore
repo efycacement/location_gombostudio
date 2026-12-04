@@ -1,0 +1,21 @@
+# Dépendances et builds
+node_modules/
+dist/
+.output/
+.vinxi/
+.tanstack/
+build/
+
+# Environnement / secrets (ne jamais commiter)
+.env
+.env.*
+!.env.example
+
+# Divers
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+.vscode/
+.idea/
+*.zip
